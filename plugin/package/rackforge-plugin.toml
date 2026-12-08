@@ -3,7 +3,7 @@ id = "org.rackforge.rf-comp"
 name = "RF-Comp"
 short_name = "RF-CMP"
 vendor = "RackForge Community"
-version = "0.2.1"
+version = "0.2.2"
 description = "A feed-forward stereo compressor with a soft knee, bounded gain-reduction range, peak or RMS detection, filtered sidechain audition, stereo link, parallel mix, and live input, output and reduction meters."
 kind = "effect"
 state_version = 2
@@ -35,8 +35,8 @@ minor = 9
 icon = "branding/icon.png"
 banner = "branding/banner.png"
 splash = "branding/splash.png"
-background_color = "#0E1216"
-accent_color = "#E8A33D"
+background_color = "#241B19"
+accent_color = "#F5AB80"
 
 [component]
 abi = "wasm-v1"
