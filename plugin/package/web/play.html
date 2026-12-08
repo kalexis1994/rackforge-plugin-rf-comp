@@ -35,7 +35,7 @@
           radial-gradient(120% 80% at 50% -10%, #1b232b 0%, var(--panel) 60%),
           repeating-linear-gradient(0deg, #10151a 0 3px, #0d1216 3px 6px);
         color: var(--ink);
-        font-family: "Segoe UI", Roboto, system-ui, sans-serif;
+        font-family: var(--effect-type);
         display: flex;
         flex-direction: column;
         overflow: hidden;
@@ -52,13 +52,13 @@
 
       .wordmark {
         font-size: 22px;
-        font-weight: 700;
+        font-weight: 600;
         letter-spacing: 0.12em;
       }
 
       .subtitle {
         color: var(--accent);
-        font-size: 12px;
+        font-size: 14px;
         letter-spacing: 0.04em;
       }
 
@@ -109,9 +109,9 @@
       }
 
       .group-name {
-        font-weight: 700;
+        font-weight: 600;
         letter-spacing: 0.08em;
-        font-size: 12px;
+        font-size: 14px;
         color: var(--muted);
         text-transform: uppercase;
       }
@@ -179,14 +179,14 @@
       }
 
       .knob .label {
-        font-size: 10px;
+        font-size: 12px;
         color: var(--muted);
         letter-spacing: 0.04em;
         text-transform: uppercase;
       }
 
       .knob .reading {
-        font-size: 10px;
+        font-size: 12px;
         color: var(--ink);
         font-variant-numeric: tabular-nums;
       }
@@ -196,7 +196,7 @@
         height: 46px;
         margin-bottom: 4px;
         border-radius: 10px;
-        font-size: 11px;
+        font-size: 13px;
         letter-spacing: 0.06em;
         text-transform: uppercase;
       }
@@ -222,7 +222,7 @@
 
       .choice button {
         padding: 3px 8px;
-        font-size: 11px;
+        font-size: 13px;
         border-radius: 6px;
       }
 
@@ -290,7 +290,7 @@
       .transfer-kicker,
       .transfer-axis {
         color: var(--muted);
-        font-size: 10px;
+        font-size: 12px;
         letter-spacing: 0.1em;
         text-transform: uppercase;
       }
@@ -299,20 +299,20 @@
         margin: 6px 0 2px;
         color: var(--ink);
         font-size: clamp(22px, 3vw, 38px);
-        font-weight: 700;
+        font-weight: 600;
         letter-spacing: -0.03em;
         font-variant-numeric: tabular-nums;
       }
 
       .transfer-summary {
         color: var(--accent);
-        font-size: 12px;
+        font-size: 14px;
         min-height: 18px;
       }
 
       .transfer-hint {
         color: var(--muted);
-        font-size: 11px;
+        font-size: 13px;
         line-height: 1.45;
         max-width: 48ch;
         margin-top: 12px;
@@ -403,14 +403,14 @@
       .meter-scale {
         display: flex;
         justify-content: space-between;
-        font-size: 9px;
+        font-size: 11px;
         color: var(--muted);
         font-variant-numeric: tabular-nums;
       }
 
       .status {
         padding: 6px 20px 10px;
-        font-size: 11px;
+        font-size: 13px;
         color: var(--muted);
         border-top: 1px solid #222a32;
         min-height: 28px;
@@ -525,7 +525,8 @@
       header select { background-color: #182027; color: #fff4e2; }
       @media (max-height: 380px) { header { min-height: 0; } }
     </style>
-  </head>
+    <link rel="stylesheet" href="type.css">
+</head>
   <body>
     <header>
       <div>
